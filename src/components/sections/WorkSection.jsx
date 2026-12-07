@@ -97,6 +97,7 @@ const projects = [
         description:
             "A modern streetwear fashion website showcasing collections, new arrivals, and urban-inspired clothing with a clean e-commerce experience.",
         url: "https://www.vrilcouture.co.za/",
+        image: "/projects/vril-couture.jpg",
         tags: ["Fashion", "E-commerce", "Web Design"]
     },
     {
