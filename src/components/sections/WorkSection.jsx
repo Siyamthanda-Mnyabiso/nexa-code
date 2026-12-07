@@ -97,6 +97,7 @@ const projects = [
         description:
             "A modern streetwear fashion website showcasing collections, new arrivals, and urban-inspired clothing with a clean e-commerce experience.",
         url: "https://www.vrilcouture.co.za/",
+        image: "/projects/vril-couture.jpg",
         tags: ["Fashion", "E-commerce", "Web Design"]
     },
     {
@@ -133,13 +134,6 @@ const projects = [
             "A podcast website built to showcase episodes, grow community engagement, and give listeners a home to follow the show across platforms.",
         url: "https://bwss-dun.vercel.app/",
         tags: ["Podcast", "Media", "Web Design"]
-    },
-    {
-        title: "Eleve Studios",
-        description:
-            "A modern fashion brand website showcasing collections and products with a clean e-commerce experience.",
-        url: "https://eleve-studios.vercel.app/",
-        tags: ["Fashion", "E-commerce", "Web Design"]
     },
     {
         title: "Liya M",
