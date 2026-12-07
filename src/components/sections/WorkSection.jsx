@@ -135,13 +135,6 @@ const projects = [
         tags: ["Podcast", "Media", "Web Design"]
     },
     {
-        title: "Eleve Studios",
-        description:
-            "A modern fashion brand website showcasing collections and products with a clean e-commerce experience.",
-        url: "https://eleve-studios.vercel.app/",
-        tags: ["Fashion", "E-commerce", "Web Design"]
-    },
-    {
         title: "Liya M",
         description:
             "The official artist website for DJ Liya M, built to showcase her sound, upcoming shows, and connect with fans.",
