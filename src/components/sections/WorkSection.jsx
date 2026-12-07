@@ -38,15 +38,6 @@ const projects = [
         tags: ["Marketplace", "UI/UX", "Figma"],
     },
     {
-        title: "Baskit",
-        description:
-            "A grocery price-comparison and delivery platform: browse and compare retailers, basket, checkout and order tracking.",
-        url: "https://www.figma.com/design/eNWnHwFcR7Z4mj9hirFOMe/?node-id=43-5",
-        image: "/projects/baskit.jpg",
-        cta: "View Design →",
-        tags: ["E-commerce", "UI/UX", "Figma"],
-    },
-    {
         title: "Two Men and a Truck",
         description:
             "A website redesign for a Johannesburg and Cape Town moving company, built around instant online quotes, with desktop and mobile layouts.",
