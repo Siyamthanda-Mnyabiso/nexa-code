@@ -2,6 +2,78 @@ import Container from "../layout/Container";
 
 const projects = [
     {
+        title: "DonkiCom",
+        description:
+            "A free platform for discovering indie films and series, with hidden analytics that give filmmakers real insight into their audience.",
+        url: "https://www.figma.com/design/dLHhYg2rneDUbzP4L0UhgX/Donkicom?node-id=90-3699",
+        image: "/projects/donkicom.png",
+        cta: "View Design →",
+        tags: ["Product Design", "UI/UX", "Figma"],
+    },
+    {
+        title: "Ollo",
+        description:
+            "A pay-link platform for independent sellers on Instagram, WhatsApp and TikTok: one pay page, simple checkout and order management. Landing page, seller dashboard, storefront and admin designed.",
+        url: "https://www.figma.com/design/EhExsqLsFyHFUp6PNMwCzb/?node-id=45-4334",
+        image: "/projects/ollo.jpg",
+        cta: "View Design →",
+        tags: ["Product Design", "UI/UX", "Figma"],
+    },
+    {
+        title: "HappiGo Commute",
+        description:
+            "A Cape Town commuter PWA for rider pickups, live pickup progress and monthly passes, with driver, admin and employer screens.",
+        url: "https://www.figma.com/design/a6KslA9vyLTiAaO7YrUOjC/?node-id=5-185",
+        image: "/projects/happigo-commute.jpg",
+        cta: "View Design →",
+        tags: ["Mobile App", "UI/UX", "Figma"],
+    },
+    {
+        title: "Pebble",
+        description:
+            "A marketplace for booking local service providers, with discovery, provider profiles, booking flow, and provider and admin dashboards.",
+        url: "https://www.figma.com/design/NBBCtxe55M7ixcocLwpnqj/?node-id=19-2",
+        image: "/projects/pebble.jpg",
+        cta: "View Design →",
+        tags: ["Marketplace", "UI/UX", "Figma"],
+    },
+    {
+        title: "Baskit",
+        description:
+            "A grocery price-comparison and delivery platform: browse and compare retailers, basket, checkout and order tracking.",
+        url: "https://www.figma.com/design/eNWnHwFcR7Z4mj9hirFOMe/?node-id=43-5",
+        image: "/projects/baskit.jpg",
+        cta: "View Design →",
+        tags: ["E-commerce", "UI/UX", "Figma"],
+    },
+    {
+        title: "Two Men and a Truck",
+        description:
+            "A website redesign for a Johannesburg and Cape Town moving company, built around instant online quotes, with desktop and mobile layouts.",
+        url: "https://www.figma.com/design/37JQIfciWSxs5SQOL8Z1Ti/?node-id=11-2",
+        image: "/projects/tmt.jpg",
+        cta: "View Design →",
+        tags: ["Redesign", "Web Design", "Figma"],
+    },
+    {
+        title: "KhazimlaQhawe",
+        description:
+            "An event hire website for decor, furniture and catering equipment, with a catalogue, quote request and service pages.",
+        url: "https://www.figma.com/design/Yb7MXf5os2pLa5B4re7VwS/?node-id=2-14",
+        image: "/projects/khazimla.jpg",
+        cta: "View Design →",
+        tags: ["Event Hire", "Web Design", "Figma"],
+    },
+    {
+        title: "Inevita",
+        description:
+            "A website and admin panel for a creative studio covering brand strategy, video, social content and motion design.",
+        url: "https://www.figma.com/design/ugfZ9mCrRTc1cJg08gzg2F/?node-id=15-123",
+        image: "/projects/inevita.jpg",
+        cta: "View Design →",
+        tags: ["Creative Studio", "Web Design", "Figma"],
+    },
+    {
         title: "TopDeck",
         description:
             "A beauty service booking platform designed to help clients discover, book, and manage appointments with ease.",
@@ -137,13 +209,21 @@ export default function WorkSection() {
                             key={project.title}
                             className="rounded-3xl overflow-hidden border border-zinc-800 bg-zinc-950"
                         >
-                            {/* Website Preview */}
+                            {/* Project Preview */}
                             <div className="h-[350px] md:h-[500px] overflow-hidden border-b border-zinc-800">
-                                <iframe
-                                    src={project.url}
-                                    title={project.title}
-                                    className="w-full h-full"
-                                />
+                                {project.image ? (
+                                    <img
+                                        src={project.image}
+                                        alt={project.title}
+                                        className="w-full h-full object-cover object-top"
+                                    />
+                                ) : (
+                                    <iframe
+                                        src={project.url}
+                                        title={project.title}
+                                        className="w-full h-full"
+                                    />
+                                )}
                             </div>
 
                             {/* Project Info */}
@@ -173,7 +253,7 @@ export default function WorkSection() {
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center gap-2 mt-8 px-6 py-3 rounded-full bg-lime-400 text-black font-medium hover:scale-105 transition"
                                 >
-                                    Visit Website →
+                                    {project.cta || "Visit Website →"}
                                 </a>
                             </div>
                         </div>
